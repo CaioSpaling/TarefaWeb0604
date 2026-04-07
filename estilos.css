@@ -1,0 +1,106 @@
+#header, #content {
+    width: 960px;
+    margin: 0 auto; /* centralizar a div */
+}
+
+#header {
+    background-color: rgb(112, 189, 212);
+    height: 150px;
+    background-image: url(informatica.png);
+    background-repeat: no-repeat;
+    background-position: left;
+}
+
+p {
+    font-size: 17px;
+    margin-left: 15px;
+}
+
+.palestrante {
+    font-style: italic;
+}
+
+#header h1 {
+    color: #ffffff;
+    padding: 50px 0 0 280px;
+}
+
+#content {
+    min-height: 50px;
+}
+
+#content #left {
+    width: 190px;
+    float: left; /* div flutuando à esquerda */
+    padding-right: 10px;
+}
+
+#lista-links {
+    list-style: none; /* tirar os pontos dos itens de lista */
+    margin-left: 0;
+    padding-left: 0;
+}
+
+#lista-links li {
+    height: 30px;
+    padding: 5px;
+}
+
+#lista-links a {
+    padding: 5px;
+    height: 30px;
+    font-size: 18px;
+    text-decoration: none; /* retira o sublinhado */
+    color: #000000;
+    display: block;
+}
+
+#lista-links a:hover, #lista-links .active {
+    background-color: rgb(137, 207, 240);
+}
+
+#content #right {
+    width: 760px;
+    float: right; /* div flutuando à direita */
+}
+
+#content #right p {
+    text-align: justify;
+}
+
+#footer {
+    margin: 0 auto;
+    clear: both;
+    background-color: rgb(112, 189, 212);   
+    height: 150px;
+    width: 960px;
+    text-align: center;
+    line-height: 150px; /* centralização vertical */
+}
+
+div {
+    margin-top: 20px;   
+}
+
+.mensagem {
+    width: 31%;
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#sucesso:target {
+    display: block;
+}
+
+#textA {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
